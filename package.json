@@ -1,0 +1,20 @@
+{
+  "name": "hello-world-app",
+  "version": "1.0.0",
+  "description": "A simple hello world Forge app",
+  "main": "index.js",
+  "scripts": {
+    "build": "forge build",
+    "deploy": "forge deploy",
+    "lint": "forge lint",
+    "tunnel": "forge tunnel"
+  },
+  "dependencies": {
+    "@forge/api": "^2.0.0",
+    "@forge/resolver": "^1.7.0",
+    "@forge/ui": "^1.0.0"
+  },
+  "devDependencies": {
+    "@forge/cli": "^12.7.0"
+  }
+}

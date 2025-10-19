@@ -1,0 +1,21 @@
+app:
+  id: ari:cloud:ecosystem::app/dcef720a-4b4e-4cd6-914d-da17920d3053
+  runtime:
+    name: nodejs22.x
+modules:
+  jira:globalPage:
+    - key: hello-world-page
+      title: Hello World
+      resource: main
+      resolver:
+        function: resolver
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
